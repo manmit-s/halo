@@ -1,0 +1,4 @@
+# Lenovo LOQ 4-zone RGB keyboard (ITE 8295, 048d:c993).
+# Must sort before 73-seat-late.rules so TAG+="uaccess" grants an ACL to the active seat user.
+# Security note: see README.md for the other HID collections sharing /dev/hidraw1.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="c993", TAG+="uaccess", MODE="0660"
