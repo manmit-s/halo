@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Halo
+Comment=Control the 4-zone RGB keyboard of a Lenovo LOQ laptop
+Exec=/usr/local/bin/halo
+Icon=io.github.halo
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+StartupNotify=true
+StartupWMClass=io.github.halo
